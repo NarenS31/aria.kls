@@ -71,3 +71,7 @@ venv/
 # Local application and editor state.
 /.claude/
 /.codex/
+
+# Scraped contacts and generated mail: never commit
+outreach/data/*.csv
+outreach/generated_emails/
