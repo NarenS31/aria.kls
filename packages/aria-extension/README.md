@@ -60,8 +60,10 @@ npm run build          # writes dist/
 ## Package for the Chrome Web Store
 
 ```bash
-npm run zip            # builds, then writes aria-pace-extension-<version>.zip
+./scripts/package_zip.sh   # typecheck, tests, build, manifest checks, then dist/aria-extension-store.zip
 ```
+
+Copy-paste listing fields, permission justifications and the privacy policy are in `store/`.
 
 Then, in the [Chrome Web Store developer dashboard](https://chrome.google.com/webstore/devconsole): create an item, upload the zip, and fill in the listing.
 

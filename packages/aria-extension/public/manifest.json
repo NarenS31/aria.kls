@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ARIA Pace",
   "version": "0.1.0",
-  "description": "Holds back hints while you are still working a problem out, on ChatGPT, Claude, Khan Academy and DeltaMath. Everything stays on your device.",
+  "description": "Asks ChatGPT, Claude and Khan Academy's tutor not to give the next step while you are still working. Runs only in your browser.",
   "permissions": ["storage"],
   "content_scripts": [
     {

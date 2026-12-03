@@ -23,6 +23,7 @@ A reproducibility package for **when a math tutor should speak and when it shoul
 | `data/problem_bank.jsonl` | the 30-problem math bank (prompt, answer or equation, topic, level); answers are re-derived by SymPy in the main repository |
 | `annotate.html` | offline annotation tool for two raters, with Cohen's kappa and ground-truth export |
 | `kappa.py` | the same agreement computation as a command-line script |
+| `tutor_audit.py` | simulated multi-problem tutor audit: baseline vs the `quiet` gate, hints and estimated tokens; writes `results/audit-results.svg` and `results/audit_summary.md`. Simulated students only. `python benchmark/tutor_audit.py` |
 | `data/sample_items.jsonl` | three invented example messages for trying the tool |
 
 ## Task and metrics

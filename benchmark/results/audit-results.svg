@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" role="img" aria-labelledby="t d" font-family="system-ui,Helvetica,Arial,sans-serif">
+<title id="t">Baseline versus ARIA-Pace quiet gate on simulated multi-step transcripts</title>
+<desc id="d">Hints: baseline 2852, ARIA-Pace 2399 (15.9% fewer). Estimated tokens: baseline 640276, ARIA-Pace 538787 (15.9% fewer). Simulated students; no classroom efficacy claims.</desc>
+<rect width="900" height="510" fill="#fff"/>
+<text x="70" y="34" font-size="20" font-weight="700" fill="#20211d">Baseline vs ARIA-Pace (quiet) on 300 simulated student transcripts</text>
+<text x="70" y="56" font-size="13" fill="#4a4b44">Same students, same answers; fewer tutor interruptions with the frozen gate</text>
+<line x1="60" y1="330" x2="320" y2="330" stroke="#d9d5c6"/>
+<rect x="70" y="110.0" width="75" height="220.0" fill="#9a9a90"/>
+<text x="107" y="102.0" font-size="14" font-weight="700" text-anchor="middle" fill="#20211d">2,852</text>
+<text x="107" y="350" font-size="13" text-anchor="middle" fill="#20211d">Baseline</text>
+<rect x="165" y="144.9" width="75" height="185.1" fill="#efb928"/>
+<text x="202" y="136.9" font-size="14" font-weight="700" text-anchor="middle" fill="#20211d">2,399</text>
+<text x="202" y="350" font-size="13" text-anchor="middle" fill="#20211d">ARIA-Pace</text>
+<text x="155" y="378" font-size="14" font-weight="700" text-anchor="middle" fill="#20211d">Hints triggered: 15.9% fewer</text>
+<line x1="460" y1="330" x2="720" y2="330" stroke="#d9d5c6"/>
+<rect x="470" y="110.0" width="75" height="220.0" fill="#9a9a90"/>
+<text x="507" y="102.0" font-size="14" font-weight="700" text-anchor="middle" fill="#20211d">640,276</text>
+<text x="507" y="350" font-size="13" text-anchor="middle" fill="#20211d">Baseline</text>
+<rect x="565" y="144.9" width="75" height="185.1" fill="#efb928"/>
+<text x="602" y="136.9" font-size="14" font-weight="700" text-anchor="middle" fill="#20211d">538,787</text>
+<text x="602" y="350" font-size="13" text-anchor="middle" fill="#20211d">ARIA-Pace</text>
+<text x="555" y="378" font-size="14" font-weight="700" text-anchor="middle" fill="#20211d">Estimated tutor tokens: 15.9% fewer</text>
+<text x="70" y="418" font-size="11" fill="#62635a">Simulated multi-step replay: 300 students x 10 problems from the 30-problem bank (seed 20261203). Not real students. No classroom efficacy claims.</text>
+<text x="70" y="434" font-size="11" fill="#62635a">Counted per sequence as in the validation replay: 18.5% fewer. Missed help: 0.8% of wheel-spinning sequences.</text>
+<text x="70" y="450" font-size="11" fill="#62635a">Validation reference (ASSISTments 2009-10 logs, pooled quiet profile): 43.9% fewer hints, 3.4% missed help. Different counting and students.</text>
+<text x="70" y="466" font-size="11" fill="#62635a">Tokens are an estimate (characters / 4 plus fixed prompt and reply sizes). Hints are assumed not to change outcomes.</text>
+<text x="70" y="482" font-size="11" fill="#62635a">Students come from BKT-style generators, the same family as the policy, so this checks interruption volume, not learning.</text>
+</svg>
