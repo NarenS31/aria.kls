@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aria-pace"
+version = "0.1.0"
+description = "Frozen BKT risk gate for when a math tutor should speak and when it should wait. Research software; no efficacy claims."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []          # zero runtime dependencies
+keywords = ["tutoring", "bayesian-knowledge-tracing", "education", "llm", "intervention-timing"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "mypy>=1.8"]
+
+[project.urls]
+Homepage = "https://arialearning.org"
+Source = "https://github.com/NarenS31/aria.kls"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ariapace"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/ariapace", "tests", "scripts", "golden", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+strict = true
+files = ["src/ariapace", "tests", "scripts"]

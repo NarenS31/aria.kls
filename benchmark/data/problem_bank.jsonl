@@ -1,0 +1,30 @@
+{"equation": "3(x-4) = 2x+5", "featured": true, "id": "alg-01", "kind": "solve", "level": "intro", "prompt": "Solve for x: 3(x - 4) = 2x + 5", "topic": "algebra"}
+{"equation": "2x+7 = 15", "id": "alg-02", "kind": "solve", "level": "intro", "prompt": "Solve for x: 2x + 7 = 15", "topic": "algebra"}
+{"equation": "5x-3 = 2x+9", "id": "alg-03", "kind": "solve", "level": "intro", "prompt": "Solve for x: 5x - 3 = 2x + 9", "topic": "algebra"}
+{"equation": "(x+1)/2 = 7", "id": "alg-04", "kind": "solve", "level": "core", "prompt": "Solve for x: (x + 1)/2 = 7", "topic": "algebra"}
+{"equation": "x^2-5x+6 = 0", "featured": true, "id": "alg-05", "kind": "solve", "level": "core", "prompt": "Solve for x: x^2 - 5x + 6 = 0", "topic": "algebra"}
+{"equation": "x^2-9 = 0", "id": "alg-06", "kind": "solve", "level": "core", "prompt": "Solve for x: x^2 - 9 = 0", "topic": "algebra"}
+{"equation": "2x^2+3x-2 = 0", "id": "alg-07", "kind": "solve", "level": "advanced", "prompt": "Solve for x: 2x^2 + 3x - 2 = 0", "topic": "algebra"}
+{"answer": "x^2+6x+9", "id": "alg-08", "kind": "expr", "level": "core", "prompt": "Expand (x + 3)^2", "topic": "algebra"}
+{"answer": "2x^2+7x-4", "id": "alg-09", "kind": "expr", "level": "core", "prompt": "Expand (2x - 1)(x + 4)", "topic": "algebra"}
+{"answer": "x+2", "id": "alg-10", "kind": "expr", "level": "core", "prompt": "Simplify (x^2 - 4)/(x - 2)", "topic": "algebra"}
+{"answer": "1", "featured": true, "id": "trig-01", "kind": "expr", "level": "intro", "prompt": "Evaluate sin(pi/6) + cos(pi/3)", "topic": "trig"}
+{"answer": "1/2", "id": "trig-02", "kind": "expr", "level": "intro", "prompt": "Evaluate tan(pi/4) * cos(pi/3)", "topic": "trig"}
+{"answer": "1/2", "id": "trig-03", "kind": "expr", "level": "core", "prompt": "Evaluate cos(pi/4)^2", "topic": "trig"}
+{"answer": "tan(x)", "featured": true, "id": "trig-04", "kind": "expr", "level": "core", "prompt": "Simplify sin(x)cos(x)/(1 - sin(x)^2)", "topic": "trig"}
+{"answer": "sin(x)", "id": "trig-05", "kind": "expr", "level": "core", "prompt": "Simplify (1 - cos(x)^2)/sin(x)", "topic": "trig"}
+{"answer": "cos(x)", "id": "trig-06", "kind": "expr", "level": "core", "prompt": "Simplify sin(2x)/(2 sin(x))", "topic": "trig"}
+{"answer": "sin(x)", "id": "trig-07", "kind": "expr", "level": "intro", "prompt": "Simplify tan(x) cos(x)", "topic": "trig"}
+{"equation": "sin(x) = 1/2", "id": "trig-08", "kind": "solve", "level": "core", "prompt": "Solve sin(x) = 1/2 for 0 <= x <= pi/2", "solutions": ["pi/6"], "topic": "trig"}
+{"equation": "2cos(x) = 1", "id": "trig-09", "kind": "solve", "level": "core", "prompt": "Solve 2cos(x) = 1 for 0 <= x <= pi/2", "solutions": ["pi/3"], "topic": "trig"}
+{"equation": "tan(x) = 1", "id": "trig-10", "kind": "solve", "level": "core", "prompt": "Solve tan(x) = 1 for 0 <= x <= pi/2", "solutions": ["pi/4"], "topic": "trig"}
+{"answer": "12x^3-10x+7", "featured": true, "id": "calc-01", "kind": "expr", "level": "core", "prompt": "Differentiate f(x) = 3x^4 - 5x^2 + 7x - 9", "topic": "calculus"}
+{"answer": "2x cos(2x) - 2x^2 sin(2x)", "featured": true, "id": "calc-02", "kind": "expr", "level": "advanced", "prompt": "Differentiate f(x) = x^2 cos(2x)", "topic": "calculus"}
+{"answer": "2x sin(3x) + 3x^2 cos(3x)", "id": "calc-03", "kind": "expr", "level": "advanced", "prompt": "Differentiate f(x) = x^2 sin(3x)", "topic": "calculus"}
+{"answer": "2e^(2x)", "id": "calc-04", "kind": "expr", "level": "core", "prompt": "Differentiate f(x) = e^(2x)", "topic": "calculus"}
+{"answer": "2x/(x^2+1)", "id": "calc-05", "kind": "expr", "level": "core", "prompt": "Differentiate f(x) = ln(x^2 + 1)", "topic": "calculus"}
+{"answer": "6x(x^2+1)^2", "featured": true, "id": "calc-06", "kind": "expr", "level": "advanced", "prompt": "Differentiate f(x) = (x^2 + 1)^3", "topic": "calculus"}
+{"answer": "2x^3-2x^2+x", "featured": true, "id": "calc-07", "kind": "expr", "level": "core", "prompt": "Find the integral of 6x^2 - 4x + 1 dx", "topic": "calculus"}
+{"answer": "sin(x)", "id": "calc-08", "kind": "expr", "level": "intro", "prompt": "Find the integral of cos(x) dx", "topic": "calculus"}
+{"answer": "x^4/4", "id": "calc-09", "kind": "expr", "level": "intro", "prompt": "Find the integral of x^3 dx", "topic": "calculus"}
+{"answer": "cos(x)^2-sin(x)^2", "id": "calc-10", "kind": "expr", "level": "advanced", "prompt": "Differentiate f(x) = sin(x) cos(x)", "topic": "calculus"}

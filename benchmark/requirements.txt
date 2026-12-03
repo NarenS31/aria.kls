@@ -1,0 +1,5 @@
+# verify mode and annotation tools: standard library only.
+# --reproduce additionally needs the research pipeline's dependencies:
+numpy
+pandas
+scikit-learn

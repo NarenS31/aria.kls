@@ -1,0 +1,35 @@
+name: test-aria-pace
+on:
+  push:
+    paths: ["packages/aria-pace/**", "benchmark/**", ".github/workflows/test-aria-pace.yml"]
+  pull_request:
+    paths: ["packages/aria-pace/**", "benchmark/**", ".github/workflows/test-aria-pace.yml"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12"]
+    defaults:
+      run:
+        working-directory: packages/aria-pace
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ matrix.python-version }}" }
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - run: mypy
+        if: matrix.python-version != '3.9'
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: pip install pytest mypy
+      - run: pytest -q benchmark
+      - run: mypy --config-file mypy.ini
+        working-directory: benchmark

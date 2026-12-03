@@ -1,0 +1,88 @@
+{
+  "note": "Offline log replay on ASSISTments 2009-10 skill-builder. Not a measure of learning; no classroom claim.",
+  "research_pipeline_test_one_time": {
+    "balanced": {
+      "always_help_interventions_per_student": 2.5376884422110555,
+      "interruption_reduction": 0.15115511551155114,
+      "interventions_per_student": 2.154103852596315,
+      "missed_help_share": 0.0019305019305019305,
+      "n_students": 597,
+      "n_y1_with_help_opportunity": 518
+    },
+    "quiet": {
+      "always_help_interventions_per_student": 2.5376884422110555,
+      "interruption_reduction": 0.5201320132013201,
+      "interventions_per_student": 1.2177554438860971,
+      "missed_help_share": 0.03667953667953668,
+      "n_students": 597,
+      "n_y1_with_help_opportunity": 518
+    },
+    "supportive": {
+      "always_help_interventions_per_student": 2.5376884422110555,
+      "interruption_reduction": 0.03168316831683171,
+      "interventions_per_student": 2.457286432160804,
+      "missed_help_share": 0.0,
+      "n_students": 597,
+      "n_y1_with_help_opportunity": 518
+    }
+  },
+  "research_pipeline_validation": {
+    "balanced": {
+      "always_help_interventions_per_student": 2.6996644295302015,
+      "interruption_reduction": 0.12989434431323799,
+      "interventions_per_student": 2.348993288590604,
+      "missed_help_share": 0.0,
+      "n_students": 596,
+      "n_y1_with_help_opportunity": 580
+    },
+    "quiet": {
+      "always_help_interventions_per_student": 2.6996644295302015,
+      "interruption_reduction": 0.49844623990055936,
+      "interventions_per_student": 1.354026845637584,
+      "missed_help_share": 0.04827586206896552,
+      "n_students": 596,
+      "n_y1_with_help_opportunity": 580
+    },
+    "supportive": {
+      "always_help_interventions_per_student": 2.6996644295302015,
+      "interruption_reduction": 0.02672467371037912,
+      "interventions_per_student": 2.62751677852349,
+      "missed_help_share": 0.0,
+      "n_students": 596,
+      "n_y1_with_help_opportunity": 580
+    }
+  },
+  "shipped_policy_validation_replay": {
+    "balanced": {
+      "always_help_interventions_per_student": 2.6996644295302015,
+      "interruption_reduction": 0.06898694841516473,
+      "interventions_per_student": 2.5134228187919465,
+      "missed_help_share": 0.0,
+      "n_students": 596,
+      "n_y1_with_help_opportunity": 580
+    },
+    "quiet": {
+      "always_help_interventions_per_student": 2.6996644295302015,
+      "interruption_reduction": 0.43878185208203857,
+      "interventions_per_student": 1.5151006711409396,
+      "missed_help_share": 0.034482758620689655,
+      "n_students": 596,
+      "n_y1_with_help_opportunity": 580
+    },
+    "supportive": {
+      "always_help_interventions_per_student": 2.6996644295302015,
+      "interruption_reduction": 0.0,
+      "interventions_per_student": 2.6996644295302015,
+      "missed_help_share": 0.0,
+      "n_students": 596,
+      "n_y1_with_help_opportunity": 580
+    }
+  },
+  "sources_sha256": {
+    "baselines_val.json": "b6787befe9a88762a49048cfddc94bd2f703a21476a817ebada35e8f05a4bdee",
+    "frozen_v2.json": "c455ed7081577ec0134f81c8fcab964b073144baf7c9b54158115bae0bb96e3a",
+    "frozen_val.json": "057f4389adbc0163a54205607947ec3515be62d8cd6ca09f1bbbb4353a847dce",
+    "policy_val.json": "d96a1fc72b5a9753b19a83f129326302359763054dd5e77aebc75b5924d5cea9",
+    "test_results.json": "0872578a7ff231bbe5bf4e158062777af83fefe0bdac8d8a21de2566345a5764"
+  }
+}
