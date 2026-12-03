@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "ARIA Pace",
+  "version": "0.1.0",
+  "description": "Holds back hints while you are still working a problem out, on ChatGPT, Claude, Khan Academy and DeltaMath. Everything stays on your device.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*", "https://claude.ai/*", "https://*.khanacademy.org/*", "https://*.deltamath.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "ARIA Pace", "default_icon": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" } },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'none'" }
+}

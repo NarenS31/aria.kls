@@ -1,0 +1,22 @@
+{
+  "name": "aria-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Manifest V3 extension that paces tutor hints on chatgpt.com, claude.ai and khanacademy.org. On-device only.",
+  "scripts": {
+    "sync-pace": "node scripts/sync-pace.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "zip": "npm run build && node scripts/zip.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.300",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.6.0"
+  }
+}

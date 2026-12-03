@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ARIA Pace settings</title>
+<style>
+ body{width:340px;margin:12px;font:13px/1.45 system-ui,sans-serif;color:#20211d}
+ h1{font-size:15px;margin:0 0 8px} label{display:block;margin:8px 0 2px;font-weight:600}
+ input[type=range]{width:100%} .row{display:flex;justify-content:space-between}
+ .sites label{display:inline-block;font-weight:400;margin-right:10px}
+ .fine{color:#62635a;font-size:11.5px} code,.g{background:#f3f3ee;padding:4px 6px;border-radius:4px;display:block;font-size:11px}
+ button{font:inherit;margin-top:8px;padding:3px 8px} fieldset{margin:0 0 10px;border:1px solid #ccc;border-radius:6px}
+</style></head><body>
+<h1>ARIA Pace</h1>
+<fieldset id="lab"><legend>Lab / Tutoring Center mode</legend>
+<p class="fine" id="labInfo">Lock the guardrail on a shared computer with a 4-digit PIN. No accounts, no student data. This deters casual changes; it is not tamper-proof.</p>
+<label for="pin">4-digit PIN</label><input id="pin" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off" style="width:6em">
+<button id="labBtn">Lock with PIN</button><p id="labMsg" class="fine" role="status"></p></fieldset>
+<div id="settingsBlock"><label class="row"><span>Pacing on</span><input type="checkbox" id="enabled"></label>
+<p class="fine"><b>Layer A</b> times your typing in the message box (heuristic). It unlocks scaffolding when you stall or erase in a burst. Longer pauses suit deep-focus work.</p>
+<label for="pause" class="row"><span>Stall after a pause of</span><span id="pauseOut"></span></label>
+<input id="pause" type="range" min="2" max="60" step="1">
+<label for="burst" class="row"><span>Backspace burst</span><span id="burstOut"></span></label>
+<input id="burst" type="range" min="3" max="20" step="1">
+<label for="win" class="row"><span>...within</span><span id="winOut"></span></label>
+<input id="win" type="range" min="1" max="10" step="1">
+<div class="sites"><label>Sites:</label><label><input type="checkbox" id="site-chatgpt"> ChatGPT</label><label><input type="checkbox" id="site-claude"> Claude</label><label><input type="checkbox" id="site-khan"> Khan Academy</label><label><input type="checkbox" id="site-deltamath"> DeltaMath (readout only)</label></div>
+<p class="fine"><b>Layer B</b> is the frozen aria-pace "quiet" policy over first tries you mark in the pill. Not adjustable here.</p>
+<p class="fine">Added to your outgoing message only while both layers say you are still working it out:</p>
+<span class="g" id="guard"></span>
+<button id="defaults">Restore defaults</button></div>
+<p class="fine">Everything stays on this device. No network requests, no analytics. Research prototype; no claim about learning.</p>
+<script src="popup.js"></script></body></html>
