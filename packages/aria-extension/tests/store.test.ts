@@ -42,3 +42,12 @@ test("the packaging script exists, is strict, and checks the manifest", () => {
   assert.match(sh, /dist\/aria-extension-store\.zip/);
   assert.match(sh, /manifest_version !== 3/);
 });
+test("only the two owner-filled markers remain, and dates and links are filled in", () => {
+  for (const t of [listing, policy]) {
+    const markers = (t.match(/\[[A-Z_ ]{3,}\]/g) ?? []).filter((m) => !["[YOUR_EMAIL]", "[YOUR_POSTAL_ADDRESS]"].includes(m));
+    assert.deepEqual(markers, []);
+  }
+  assert.match(policy, /Last updated: December 2, 2026/);
+  assert.ok(listing.includes("https://github.com/NarenS31/aria.kls"));
+  assert.match(policy, /\[YOUR_EMAIL\]/); assert.match(policy, /\[YOUR_POSTAL_ADDRESS\]/);
+});

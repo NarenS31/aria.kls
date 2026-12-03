@@ -1,6 +1,6 @@
 # ARIA Pace browser extension: privacy policy
 
-*Last updated: [DATE]. Contact: [EMAIL]. Publisher: ARIA research initiative, [POSTAL ADDRESS].*
+*Last updated: December 2, 2026. Contact: [YOUR_EMAIL]. Publisher: ARIA research initiative, [YOUR_POSTAL_ADDRESS].*
 
 **In short: the extension runs only on your device and sends nothing anywhere.**
 
@@ -22,8 +22,8 @@
 
 **Your choices.** Switch it off from the on-page pill or the toolbar popup, or remove the extension.
 
-**Contact.** [EMAIL]
+**Contact.** [YOUR_EMAIL]
 
 ---
 
-*Hosting note (delete before publishing):* the website already has a `/privacy` page for its sign-up form. Add this text as a section there, or publish it at a new URL (for example `/privacy/extension`) and enter that URL in the Chrome Web Store privacy field. The text here is a draft, not legal advice.
+*Hosting note (delete before publishing):* the website's `/privacy` page now carries this policy as its "ARIA-Pace Browser Extension" section (anchor `#extension`), using the contact address already published on that page. This file is the store-side copy: put your email and postal address in the two `[YOUR_...]` markers if you publish it anywhere else. The text is a draft, not legal advice.

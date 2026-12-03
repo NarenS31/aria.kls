@@ -1,6 +1,6 @@
 # Chrome Web Store listing: copy and paste
 
-Fields below are for the Developer Dashboard. Replace the `[...]` items. Screenshots (1280x800) and a 440x280 promo tile are not generated here: capture the pill on a real chat page and the popup.
+Fields below are for the Developer Dashboard. Fill the `[YOUR_...]` markers (none are in the fields below; they are in `PRIVACY_POLICY.md`). Screenshots (1280x800) and a 440x280 promo tile are not generated here: capture the pill on a real chat page and the popup.
 
 ## Store listing tab
 
@@ -30,7 +30,7 @@ Privacy: everything runs on your device. No accounts, no analytics, no network r
 
 Honest limits: this is a research prototype. The policy was evaluated by replaying old tutoring logs, not in a classroom study, and we make no claim that it improves learning. The added line is a request that the AI may ignore. Site layouts change and can break the extension; tell us if it does.
 
-Open source: [GitHub URL]. Website: https://arialearning.org
+Open source: https://github.com/NarenS31/aria.kls. Website: https://arialearning.org
 ```
 
 ## Privacy tab
@@ -49,7 +49,7 @@ Open source: [GitHub URL]. Website: https://arialearning.org
 - It does process website content locally (the message box) and key timing locally. Mention this in the policy (see `PRIVACY_POLICY.md`) rather than in a "collected" box.
 - Certify: not sold or transferred to third parties; not used for unrelated purposes; not used for creditworthiness or lending.
 
-**Privacy policy URL:** `https://arialearning.org/privacy` (see the note in `PRIVACY_POLICY.md`: the site's existing /privacy page covers the sign-up form, so add the extension section there, or host this text at a new URL and use that instead).
+**Privacy policy URL:** `https://arialearning.org/privacy` (the page has a dedicated "ARIA-Pace Browser Extension" section, `#extension`; deploy the site before submitting so the URL is live).
 
 ## Review tips
 
